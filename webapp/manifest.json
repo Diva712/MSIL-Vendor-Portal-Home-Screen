@@ -69,7 +69,7 @@
         "settings": {}
       },
       "oJson": {
-        "type": "sap.ui.model.json.JSONModel",
+        "type": "sap.ui.model.json.JSONModel"
       }
     },
     "resources": {

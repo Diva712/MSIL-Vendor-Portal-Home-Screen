@@ -3,7 +3,11 @@
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
         <content >
-            <Table  items="{oModel>/VENDORSet}" id="vendorTable"  busyIndicatorDelay="0">
+
+            <!-- Binding using Odata Model -->
+
+
+            <!-- <Table  items="{oModel>/VENDORSet}" id="vendorTable"  busyIndicatorDelay="0">
 
                 <headerToolbar>
                     <Toolbar > 
@@ -115,7 +119,124 @@
                         
 
                 </items>
-            </Table>
+            </Table> -->
+
+            <!-- Binding using Json Model -->
+
+
+             <Table  items="{oJson>/results}" id="vendorTable"  busyIndicatorDelay="0">
+
+                <headerToolbar>
+                    <Toolbar > 
+                        <Title text="MSIL Vendor List"></Title>
+                    </Toolbar>
+                </headerToolbar>
+
+                <columns>
+
+                    <Column>
+                        <Text text="Vendor Id"></Text>
+                    </Column>
+
+                      <Column>
+                        <Text text="Vendor Name"></Text>
+                    </Column>
+
+                      <Column>
+                        <Text text="Location"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Product Type"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Email"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Phone No"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Turnover"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Start Date"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Rating"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Status"></Text>
+                    </Column>
+                
+                </columns>
+
+                <items>
+
+                        <ColumnListItem >
+                            <cells>
+                                <Text text="{oJson>Vendorid}"></Text>
+                            </cells>
+                       
+                            <cells>
+                                <Text text="{oJson>Vendorname}"></Text>
+                            </cells>
+                        
+
+                            <cells>
+                                <Text text="{oJson>Location}"></Text>
+                            </cells>
+                    
+
+                     
+                            <cells>
+                                <Text text="{oJson>Producttype}"></Text>
+                            </cells>
+                      
+
+                     
+                            <cells>
+                                <Text text="{oJson>Email}"></Text>
+                            </cells>
+                       
+
+                      
+                            <cells>
+                                <Text text="{oJson>Phoneno}"></Text>
+                            </cells>
+                    
+                        
+                            <cells>
+                                <Text text="{oJson>Turnover}"></Text>
+                            </cells>
+                        
+
+                       
+                            <cells>
+                                <Text text="{oJson>Startdate}"></Text>
+                            </cells>
+                      
+                     
+                            <cells>
+                                <Text text="{oJson>Rating}"></Text>
+                            </cells>
+                       
+
+                        
+                            <cells>
+                                <Text text="{oJson>Status}"></Text>
+                            </cells>
+
+                            </ColumnListItem >
+                        
+
+                </items>
+            </Table> 
 
         </content>
     </Page>
