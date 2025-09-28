@@ -1,0 +1,122 @@
+<mvc:View controllerName="com.ingenx.vendor.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content >
+            <Table  items="{oModel>/VENDORSet}" id="vendorTable"  busyIndicatorDelay="0">
+
+                <headerToolbar>
+                    <Toolbar > 
+                        <Title text="MSIL Vendor List"></Title>
+                    </Toolbar>
+                </headerToolbar>
+
+                <columns>
+
+                    <Column>
+                        <Text text="Vendor Id"></Text>
+                    </Column>
+
+                      <Column>
+                        <Text text="Vendor Name"></Text>
+                    </Column>
+
+                      <Column>
+                        <Text text="Location"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Product Type"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Email"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Phone No"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Turnover"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Start Date"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Rating"></Text>
+                    </Column>
+
+                      <Column >
+                        <Text text="Status"></Text>
+                    </Column>
+                
+                </columns>
+
+                <items>
+
+                        <ColumnListItem >
+                            <cells>
+                                <Text text="{oModel>Vendorid}"></Text>
+                            </cells>
+                       
+                            <cells>
+                                <Text text="{oModel>Vendorname}"></Text>
+                            </cells>
+                        
+
+                            <cells>
+                                <Text text="{oModel>Location}"></Text>
+                            </cells>
+                    
+
+                     
+                            <cells>
+                                <Text text="{oModel>Producttype}"></Text>
+                            </cells>
+                      
+
+                     
+                            <cells>
+                                <Text text="{oModel>Email}"></Text>
+                            </cells>
+                       
+
+                      
+                            <cells>
+                                <Text text="{oModel>Phoneno}"></Text>
+                            </cells>
+                    
+                        
+                            <cells>
+                                <Text text="{oModel>Turnover}"></Text>
+                            </cells>
+                        
+
+                       
+                            <cells>
+                                <Text text="{oModel>Startdate}"></Text>
+                            </cells>
+                      
+                     
+                            <cells>
+                                <Text text="{oModel>Rating}"></Text>
+                            </cells>
+                       
+
+                        
+                            <cells>
+                                <Text text="{oModel>Status}"></Text>
+                            </cells>
+
+                            </ColumnListItem >
+                        
+
+                </items>
+            </Table>
+
+        </content>
+    </Page>
+</mvc:View>
